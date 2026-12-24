@@ -2,7 +2,7 @@ Welcome to the virtualjaguar-libretro wiki.
 
 This wiki is intentionally thin — the canonical, maintained references live elsewhere:
 
-- **Project site** (features, enhancement evidence, compatibility matrices): https://jaguar.provenance-emu.com/
+- **Project site** (features, enhancement evidence, compatibility matrices): https://virtualjaguar.org/
 - **Core documentation** (options, BIOS, controllers): https://docs.libretro.com/library/virtual_jaguar/
 - **Release notes**: https://github.com/libretro/virtualjaguar-libretro/tree/master/docs
 - **Bug reports**: https://github.com/libretro/virtualjaguar-libretro/issues
